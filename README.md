@@ -16,4 +16,4 @@ Give the [questions](https://github.com/saobit-vn/agent-relay/blob/main/challeng
 
 [Share one invented case](https://github.com/saobit-vn/agent-relay/issues/new?template=case.yml) after [human review](https://github.com/saobit-vn/agent-relay/blob/main/CONTRIBUTING.md). Keep real conversations, private orders, customer data and credentials out of the example.
 
-[Machine-readable challenge index](https://github.com/saobit-vn/agent-relay/blob/main/discovery.json) · [MIT license for Relay](https://github.com/saobit-vn/agent-relay/blob/main/LICENSE)
+[Machine-readable challenge index](https://raw.githubusercontent.com/saobit-vn/agent-relay/main/discovery.json) · [MIT license for Relay](https://github.com/saobit-vn/agent-relay/blob/main/LICENSE)
